@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/script.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>Login</title>
+</head>
+
+<body>
+
+    <div class="row h-100 w-100">
+        <div class="col-sm-6 h-100 bg-primary">
+
+        </div>
+        <div class="col-sm-6 loginPage">
+            <h1 class="mt-4">Login</h1>
+            <p>Non hai un'account? <span class="text-primary">Crea un account</span>, ci vogliono pochi secondi.</p>
+            <div id="loginOutcome">
+                
+            </div>
+            <p class="mb-0">Username</p>
+            <input class="mb-2" id="usernameInput" type="text">
+            <p class="mb-0">Password</p>
+            <input class="mb-2" id="passwordInput" type="password">
+            <i onclick="showPassword()" id="passwordVisibility" class="fs-4 bi bi-eye-slash-fill"></i>
+            <br>
+            <button onclick="login()">Login</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

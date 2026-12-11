@@ -1,0 +1,21 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    height: 100vh;
+    width: 100vw;
+}
+
+input {
+    border: none;
+    border-bottom: solid .1rem black;
+    outline: none;
+}
+
+.loginPage {
+    font-family: "Montserrat", sans-serif;
+}
+
+#passwordVisibility{
+    cursor: pointer;
+}
